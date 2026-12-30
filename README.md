@@ -4,6 +4,18 @@ Software engineer and computer science graduate student working on robotics, mac
 
 [Portfolio](https://ping58972.github.io/) · [LinkedIn](https://www.linkedin.com/in/ping58972/)
 
+## Agentic AI portfolio
+
+Five AI-assisted prototypes with local tool calling, verifiable results, and downloadable demos.
+
+| Project | What it does and how it was measured |
+| --- | --- |
+| [Robot Experiment Investigator](https://github.com/ping58972/agentic-robot-experiment-investigator) | A tool-calling agent that compares two robot get-up runs, inspects episode-level torque evidence, and returns a cited diagnosis. The tool-calling model delivered the correct diagnosis and citations on 2/4 synthetic cases. |
+| [Rust CI Repair Agent](https://github.com/ping58972/agentic-rust-ci-repair) | An agent that reads a failing Rust unit test, tries allowlisted repairs in a temporary workspace, and produces a diff only after the regression suite passes. The model produced fully tested repair diffs for 4/4 seeded Rust bugs. The reference run rejected 7 candidate attempts that passed the targeted test but failed regression. |
+| [ML Experiment Coordinator](https://github.com/ping58972/agentic-ml-experiment-coordinator) | An agent that selects Mountain Car Sarsa training configurations under an episode budget and scores the final choice on disjoint holdout seeds. The model completed 4/4 budgeted scenarios and reached 144/240 holdout goals versus 144/240 for the fixed sweep, using 57,600 versus 60,000 selection episodes. |
+| [Data Quality Triage Agent](https://github.com/ping58972/agentic-data-quality-triage) | An agent that investigates CSV telemetry defects using a schema contract, aggregate checks, and row-level evidence for a human-reviewed recommendation. The model correctly diagnosed, cited, and recommended a review action on 5/5 synthetic telemetry batches. |
+| [Research Claim Checker](https://github.com/ping58972/agentic-research-claim-checker) | A research agent that searches local pages, checks measurements against claim conditions, and returns a verdict with auditable page citations. The model returned the correct verdict with valid page citations on 2/4 synthetic research claims. |
+
 ## Rust portfolio
 
 Five AI-assisted prototypes with reproducible demos, test commands, implementation notes, and measured results.
